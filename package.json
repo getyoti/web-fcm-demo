@@ -56,6 +56,6 @@
   "overrides": {
     "node-fetch": "2.7.0",
     "minimatch": "11.0.4",
-    "cross-spawn": "^7.1.2"
+    "cross-spawn": "7.1.2"
   }
 }
